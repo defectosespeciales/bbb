@@ -10,6 +10,25 @@
       content="Lo bueno, bonito y barato lo puedes encontrar en la sección de ciencia-ficción. De todas formas vamos a ver qué estás buscando."
     />
   <title>Bueno, bonito y barato</title>
+  <meta name="author" content="DFX" />
+  <meta name="theme-color" content="#0070c0" />
+  <link rel="canonical" href="https://defectosespeciales.github.io/bbb/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DFX" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:title" content="Bueno, bonito y barato" />
+  <meta property="og:description" content="Lo bueno, bonito y barato lo puedes encontrar en la sección de ciencia-ficción. De todas formas vamos a ver qué estás buscando." />
+  <meta property="og:url" content="https://defectosespeciales.github.io/bbb/" />
+  <meta property="og:image" content="https://defectosespeciales.github.io/bbb/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Panel azul con tres interruptores: rápido, barato y de calidad" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bueno, bonito y barato" />
+  <meta name="twitter:description" content="Lo bueno, bonito y barato lo puedes encontrar en la sección de ciencia-ficción. De todas formas vamos a ver qué estás buscando." />
+  <meta name="twitter:image" content="https://defectosespeciales.github.io/bbb/og-image.png" />
+  <meta name="twitter:image:alt" content="Panel azul con tres interruptores: rápido, barato y de calidad" />
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="favicon.ico" type="image/x-icon" />  
 </head>
@@ -18,20 +37,22 @@
     <h1>CONFIGURA TU PRODUCTO</h1>
     <h4>QUIERO ALGO:</h4>
     <div class="toggle" data-label="RÁPIDO">
-      <input type="checkbox" id="rapido">
+      <input type="checkbox" id="rapido" role="switch" aria-label="Rápido">
       <label for="rapido"></label>
     </div>
     <div class="toggle" data-label="BARATO">
-      <input type="checkbox" id="barato">
+      <input type="checkbox" id="barato" role="switch" aria-label="Barato">
       <label for="barato"></label>
     </div>
     <div class="toggle" data-label="DE CALIDAD">
-      <input type="checkbox" id="calidad">
+      <input type="checkbox" id="calidad" role="switch" aria-label="De calidad">
       <label for="calidad"></label>
     </div>
     <div class="separata"></div>
     <div id="mensaje" class="mensaje">Ya de entrada te digo que lo bueno, bonito y barato no existe. Si quieres algo rápido y barato no esperes excelencia.</div>
   </div>
+
+  <footer class="copy">© DFX 2026</footer>
 
   <script src="script.js"></script>
 </body>
