@@ -82,7 +82,7 @@ h1 {
 }
 
 .toggle input:checked + label {
-  background: orange; /* como las letras */
+  background: #ffa50030; /* naranja de las letras, translúcido */
 }
 
 .toggle input:checked + label::after {
