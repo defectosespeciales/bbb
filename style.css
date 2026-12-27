@@ -82,11 +82,10 @@ h1 {
 }
 
 .toggle input:checked + label {
-  background: #00cc66; /* verde */
+  background: orange; /* como las letras */
 }
 
 .toggle input:checked + label::after {
-  background: radial-gradient(circle at 35% 30%, #ffffff, #e4f7ec 65%);
   transform: translateX(26px);
 }
 
